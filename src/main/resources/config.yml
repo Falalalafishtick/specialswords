@@ -1,0 +1,3 @@
+# Set to true when your players use the RankedSwordsPack resource pack.
+# If false, the items keep their normal netherite sword / mace / spear look.
+custom-models: true

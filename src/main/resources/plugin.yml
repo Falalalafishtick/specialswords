@@ -1,0 +1,13 @@
+name: RankedSwords
+version: 1.0.0
+main: me.ranked.swords.RankedSwords
+api-version: '26.3'
+description: Legendary Armory swords - Strike, Lifestealer and Dash
+commands:
+  swords:
+    description: Give legendary swords
+    usage: /swords give <player> <strike|lifestealer|dash|frost|venom|blaze|blink|mace|spear>
+permissions:
+  swords.give:
+    description: Allows /swords give
+    default: op
